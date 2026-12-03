@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAJK Boba</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="MAJKBoba.css">
+</head>
+<body>
+    <header>
+        <div class="navBar">
+            <div class="navigation">
+                <a class="brandLN" href="index.html">
+                    <img src="../pictures/Logo.png" alt="MAJK Boba">
+
+                    <span class="brandName">
+                        <strong>MAJK</strong>
+                        <small>BOBA</small>
+                    </span>
+                </a>
+
+                <nav class="navLinks">
+                    <a href="index.html">Home</a>
+                    <a href="bestsellers.html">Bestsellers</a>
+                    <a class="active" href="customize.html">Customize</a>
+                    <a href="aboutus.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <div class="navAuth">
+                    <a class="signIn" href="#signin">Sign in</a>
+                    <a class="signUp" href="#signup">Sign up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="mainContent3">
+        <div class="customizeHeader">
+            <h1>Create Your <span>Magical Sip</span></h1>
+            <p>Pick, mix, and top it the way you want. Your magical tea is a few choices away!</p>
+        </div>
+
+        <form class="customizer" action="#" method="get">
+
+            <input type="radio" name="tea" id="tea-classic">
+            <input type="radio" name="tea" id="tea-taro" checked>
+            <input type="radio" name="tea" id="tea-matcha">
+            <input type="radio" name="tea" id="tea-choco">
+            <input type="radio" name="tea" id="tea-strawberry">
+
+            <input type="radio" name="sweetness" id="sw-0">
+            <input type="radio" name="sweetness" id="sw-25">
+            <input type="radio" name="sweetness" id="sw-50">
+            <input type="radio" name="sweetness" id="sw-75" checked>
+            <input type="radio" name="sweetness" id="sw-100">
+
+            <input type="radio" name="topping" id="top-black" checked>
+            <input type="radio" name="topping" id="top-white">
+            <input type="radio" name="topping" id="top-crystal">
+
+            <input type="radio" name="size" id="size-reg" checked>
+            <input type="radio" name="size" id="size-large">
+
+            <div class="layout">
+
+                <section class="customizeCol">
+                    <div class="stepTitle"><b>01</b> Bubble tea</div>
+                    <div class="optList teaList">
+                        <label class="optCard teaOpt" for="tea-classic">
+                            <img src="../pictures/Classic Boba.png" alt="">
+                            <span class="teaName">Classic Bubble Tea</span>
+                            <span class="allergen">Milk</span>
+                        </label>
+                        <label class="optCard teaOpt" for="tea-taro">
+                            <img src="../pictures/Taro Boba.png" alt="">
+                            <span class="teaName">Taro Bubble Tea</span>
+                            <span class="allergen">Milk</span>
+                        </label>
+                        <label class="optCard teaOpt" for="tea-matcha">
+                            <img src="../pictures/Matcha Boba.png" alt="">
+                            <span class="teaName">Matcha Bubble Tea</span>
+                            <span class="allergen">Milk</span>
+                        </label>
+                        <label class="optCard teaOpt" for="tea-choco">
+                            <img src="../pictures/Choco Boba.png" alt="">
+                            <span class="teaName">Choco Bubble Tea</span>
+                            <span class="allergen">Milk</span>
+                        </label>
+                        <label class="optCard teaOpt" for="tea-strawberry">
+                            <img src="../pictures/Strawberry boba.png" alt="">
+                            <span class="teaName">Strawberry Bubble Tea</span>
+                            <span class="allergen">Milk</span>
+                        </label>
+                    </div>
+                </section>
+
+                <section class="customizeCol">
+                    <div class="stepTitle"><b>02</b> Sweetness level</div>
+                    <div class="optList sweetList">
+                        <label class="optCard sweetOpt" for="sw-0">0%</label>
+                        <label class="optCard sweetOpt" for="sw-25">25%</label>
+                        <label class="optCard sweetOpt" for="sw-50">50%</label>
+                        <label class="optCard sweetOpt" for="sw-75">75%</label>
+                        <label class="optCard sweetOpt" for="sw-100">100%</label>
+                    </div>
+                </section>
+
+                <div class="customizeSplit">
+                    <section class="customizeCol toppingCol">
+                        <div class="stepTitle"><b>03</b> Toppings</div>
+                        <div class="optList">
+                            <label class="optCard toppingOpt" for="top-black">
+                                <img class="topIcon iconBlack" src="../pictures/Black Pearl.png" alt="">
+                                <span>Black Tapioca Pearls</span>
+                            </label>
+                            <label class="optCard toppingOpt" for="top-white">
+                                <img class="topIcon iconWhite" src="../pictures/White Pearl.png" alt="">
+                                <span>White Tapioca Pearls</span>
+                            </label>
+                            <label class="optCard toppingOpt" for="top-crystal">
+                                <img class="topIcon iconCrystal" src="../pictures/Crystal Pearl.png" alt="">
+                                <span>Crystal Pearls</span>
+                            </label>
+                        </div>
+                    </section>
+
+                    <section class="customizeCol sizeCol">
+                        <div class="stepTitle"><b>04</b> Size</div>
+                        <div class="optList sizeRow">
+                            <label class="optCard sizeOpt" for="size-reg">Regular</label>
+                            <label class="optCard sizeOpt" for="size-large">Large</label>
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="displayBoba" aria-live="polite">
+                    <div class="pvImgBox">
+                        <img class="pv v-tea-classic" src="../pictures/Classic Boba.png" alt="Classic Bubble Tea">
+                        <img class="pv v-tea-taro" src="../pictures/Taro Boba.png" alt="Taro Bubble Tea">
+                        <img class="pv v-tea-matcha" src="../pictures/Matcha Boba.png" alt="Matcha Bubble Tea">
+                        <img class="pv v-tea-choco" src="../pictures/Choco Boba.png" alt="Choco Bubble Tea">
+                        <img class="pv v-tea-strawberry" src="../pictures/Strawberry boba.png" alt="Strawberry Bubble Tea">
+                    </div>
+
+                    <div class="pvInfo">
+                        <h2 class="pvName">
+                            <span class="pv v-tea-classic">Classic Bubble Tea</span>
+                            <span class="pv v-tea-taro">Taro Bubble Tea</span>
+                            <span class="pv v-tea-matcha">Matcha Bubble Tea</span>
+                            <span class="pv v-tea-choco">Choco Bubble Tea</span>
+                            <span class="pv v-tea-strawberry">Strawberry Bubble Tea</span>
+                        </h2>
+
+                        <div class="pvRows">
+                            <div class="pvRow">
+                                <span>Sweetness</span>
+                                <strong>
+                                    <span class="pv v-sw-0">0%</span>
+                                    <span class="pv v-sw-25">25%</span>
+                                    <span class="pv v-sw-50">50%</span>
+                                    <span class="pv v-sw-75">75%</span>
+                                    <span class="pv v-sw-100">100%</span>
+                                </strong>
+                            </div>
+                            <div class="pvRow">
+                                <span>Toppings</span>
+                                <strong>
+                                    <span class="pv v-top-black">Black Tapioca Pearls</span>
+                                    <span class="pv v-top-white">White Tapioca Pearls</span>
+                                    <span class="pv v-top-crystal">Crystal Pearls</span>
+                                </strong>
+                            </div>
+                            <div class="pvRow">
+                                <span>Size</span>
+                                <strong>
+                                    <span class="pv v-size-reg">Regular</span>
+                                    <span class="pv v-size-large">Large</span>
+                                </strong>
+                            </div>
+                            <div class="pvRow pvTotal">
+                                <span>Estimated total</span>
+                                <strong>
+                                    <span class="pv v-price-reg-black">₱120</span>
+                                    <span class="pv v-price-reg-white">₱120</span>
+                                    <span class="pv v-price-reg-crystal">₱130</span>
+                                    <span class="pv v-price-large-black">₱140</span>
+                                    <span class="pv v-price-large-white">₱140</span>
+                                    <span class="pv v-price-large-crystal">₱150</span>
+                                </strong>
+                            </div>
+                            <div class="pvRow pvTotal pvAllergen">
+                                <span>Allergen Information</span>
+                                <strong><span class="allergen">Contains: Milk</span></strong>
+                            </div>
+                        </div>
+
+                        <a class="checkoutBtn" href="#checkout">Check Out</a>
+                    </div>
+                </aside>
+
+            </div>
+        </form>
+    </div>
+</body>
+</html>
